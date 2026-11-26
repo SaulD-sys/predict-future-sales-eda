@@ -17,10 +17,15 @@ classifiers = [
 ]
 dependencies = [
     "ipykernel",
+    "joblib",
     "jupyter",
+    "lightgbm",
     "matplotlib",
     "numpy",
     "pandas",
+    "psutil",
+    "pyarrow",
+    "scikit-learn",
     "scipy",
     "seaborn",
     "statsmodels",

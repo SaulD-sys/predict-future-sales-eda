@@ -16,6 +16,18 @@ competitive-data-science-predict-future-sales*
 
 # Course instructions (kept locally, not published)
 /Proyecto_1_EDA_Predict_Future_Sales.pdf
+/Proyecto_2_Pipeline_Predict_Future_Sales.pdf
+
+# Phase 2 artifacts: only the required deliverables are versioned
+#   - models/preprocessing_pipeline.pkl, models/full_pipeline.pkl
+#   - models/predictions/submission.csv (exception to the *.csv rule above)
+*.pkl
+*.joblib
+*.parquet
+*.feather
+!/models/preprocessing_pipeline.pkl
+!/models/full_pipeline.pkl
+!/models/predictions/submission.csv
 
 # Credentials and secrets
 kaggle.json
