@@ -20,7 +20,9 @@ Proyectos #1 y #2 del curso **Product Development** (Maestría), sobre el datase
 - Javier Estrada
 - José Arenales
 
-Las capturas del `git pull` de cada integrante (evidencia de colaboración del Proyecto #1) están en [`ScreenShots_Pull/`](ScreenShots_Pull/).
+El presente proyecto comprende dos fases: análisis exploratorio de datos (EDA) y desarrollo del pipeline de Machine Learning.
+
+Las evidencias de sincronización del repositorio por parte de los integrantes del equipo se encuentran en la carpeta [`ScreenShots_Pull/`](ScreenShots_Pull/).
 
 ## Datos
 
