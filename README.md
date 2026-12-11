@@ -14,6 +14,20 @@ Proyectos #1 y #2 del curso **Product Development** (Maestría), sobre el datase
 
 > El RMSE reportado en este repositorio (**0.4327**) es el de una **validación histórica interna** (meses 27–33). **No es una puntuación oficial de Kaggle**: las predicciones no se han enviado a la competencia.
 
+## Repositorios relacionados (Proyecto #3)
+
+El pipeline entrenado (`models/full_pipeline.pkl`) se pone a disposición del equipo de negocio en el Proyecto #3, mediante un API y una web app en repositorios independientes:
+
+| Pieza | Tecnología | Repositorio |
+|---|---|---|
+| **Investigación (Proyectos #1 y #2)** (este repositorio) | Jupyter, scikit-learn | [predict-future-sales-eda](https://github.com/SaulD-sys/predict-future-sales-eda) |
+| API de predicción | FastAPI, Uvicorn, Pydantic · puerto 8000 | [predict_future_sales_api](https://github.com/SaulD-sys/predict_future_sales_api) |
+| Web app (Dashboard y Predicción) | Streamlit, Plotly, pandas, requests · puerto 8501 | [predict_future_sales_webapp](https://github.com/SaulD-sys/predict_future_sales_webapp) |
+
+El API incluye una copia exacta de `full_pipeline.pkl` (mismo SHA-256). La web app no carga el modelo: lo utiliza solo a través del API.
+
+> **Publicar no es desplegar.** Los repositorios de GitHub contienen el código; ningún servidor queda en línea. El API y la web app se ejecutan localmente siguiendo las instrucciones de cada README.
+
 ## Integrantes del equipo
 
 - Saúl De León
